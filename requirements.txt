@@ -1,0 +1,16 @@
+# Core
+numpy<2
+pillow
+transformers==4.57.6
+torch>=2.4
+accelerate
+
+# Canvas Guideposts (OmniParser icon_detect + K-Means regions)
+ultralytics==8.4.90
+scikit-learn
+
+# Qwen-VL image preprocessing
+qwen-vl-utils
+
+# Optional high-throughput serving (recommended):
+#   pip install vllm
